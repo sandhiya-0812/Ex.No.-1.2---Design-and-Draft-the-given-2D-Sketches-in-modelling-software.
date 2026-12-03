@@ -1,4 +1,7 @@
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
+## DATE:08/10/2026
+## NAME:SANDHIYA G
+## REG.NO.:26009640
 
 ## AIM
  To sketch the given drawing with dimensions using fusion 360 tool.
@@ -10,27 +13,53 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
+1. Switch ON the computer and open the AutoCAD software.
+
+2. Click on New Drawing to create a new drawing file.
+
+3. Type UNITS in the command line and press Enter.
  ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
+
+4. Set the required measurement units (Millimetres) and click OK.
+
+5. Type LIMITS and specify the drawing area according to the given sketch.
+
+6. Type ZOOM and select ALL to display the drawing area.
  ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
+
+7. Select the Line command (L) to draw the straight lines as per the given dimensions.
+
+8. Use the Circle command (C) to draw circles wherever required.
  ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
+
+9. Use the Arc command (A) to create curved portions of the sketch.
+
+10. Use the Rectangle command (REC) to draw rectangular shapes.
+
+11. Use the Polygon command (POL) to draw regular polygon shapes wherever necessary.
+
+12. Use the Offset command (O) to create parallel lines at the required distances.
  ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
+
+13. Use the Trim command (TR) to remove unwanted portions of the drawing.
+
+14. Use the Extend command (EX) to extend lines up to the required boundary.
  ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
+
+15. Use the Fillet command (F) to create rounded corners wherever required.
+
+16. Use the Mirror command (MI) to create symmetrical portions of the sketch.
+
+17. Use the Move (M), Copy (CO), and Rotate (RO) commands to modify the drawing wherever necessary.
+
+18. Apply the required dimensions using the Dimension command (DIM).
+
+19. Check the drawing carefully and verify all dimensions with the given 2D sketch.
  ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
+
+20. Save the completed drawing by pressing CTRL + S and enter the required file name.
+
+21. Save the drawing in .DWG format.
  
  ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
@@ -41,6 +70,4 @@
 
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
-SANDHIYA G
-26009640
-08/10/2026
+
